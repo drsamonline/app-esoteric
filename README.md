@@ -1,5 +1,11 @@
 # Esoteric
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-esoteric — Look up a symbol, its traditions and its sources." width="100%">
+</p>
+<!-- visual:end -->
+
 A cross-cultural dictionary of symbols. **The same symbol in two cultures is two entries**, each
 attributed and each sourced — and the app never tells you what a symbol means.
 
