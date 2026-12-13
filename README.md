@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-esoteric — Look up a symbol, its traditions and its sources." width="100%">
+  <img src="assets/readme/card.svg" alt="app-esoteric: Look up a symbol, its traditions and its sources." width="100%">
 </p>
 <!-- visual:end -->
 
