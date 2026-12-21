@@ -69,6 +69,12 @@ node tests/ui-tests.js        # the page in jsdom — 23 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+74 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: entries merged into one meaning per symbol (7 failures),
 a no-match offering a nearby symbol (1), entries losing their source (1), an unknown symbol silently
 attached (5), a broken note file taking the bundle with it (1), and the attribution note dropped (1).
